@@ -168,7 +168,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({
                   <div>
                     <span className="text-slate-500 block text-[10px]">DIRECT INBOX</span>
                     <a href={`mailto:${profile.email}`} className="text-slate-200 hover:text-sky-400">
-                      {profile.email || 'badugunagamallesh@gmail.com'}
+                      {profile.email || 'badugunagamallesh1@gmail.com'}
                     </a>
                   </div>
                 </div>

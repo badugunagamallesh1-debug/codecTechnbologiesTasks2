@@ -25,7 +25,7 @@ export const AboutSection: React.FC<AboutSectionProps> = ({ profile, onOpenResum
   const [copiedEmail, setCopiedEmail] = useState(false);
 
   const copyEmail = () => {
-    navigator.clipboard.writeText(profile.email || 'badugunagamallesh@gmail.com');
+    navigator.clipboard.writeText(profile.email || 'badugunagamallesh1@gmail.com');
     setCopiedEmail(true);
     setTimeout(() => setCopiedEmail(false), 2000);
   };
@@ -88,12 +88,12 @@ export const AboutSection: React.FC<AboutSectionProps> = ({ profile, onOpenResum
               <div className="pt-4 border-t border-slate-800 grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs font-mono text-slate-300">
                 <div className="flex items-center gap-2.5 p-3 rounded-lg bg-slate-950/70 border border-slate-800">
                   <MapPin className="w-4 h-4 text-rose-400 shrink-0" />
-                  <span className="truncate">{profile.location || 'San Francisco, CA'}</span>
+                  <span className="truncate">{profile.location || 'Nellore, Andhra Pradesh, India'}</span>
                 </div>
                 <div className="flex items-center justify-between p-3 rounded-lg bg-slate-950/70 border border-slate-800">
                   <div className="flex items-center gap-2.5 min-w-0">
                     <Mail className="w-4 h-4 text-sky-400 shrink-0" />
-                    <span className="truncate">{profile.email || 'badugunagamallesh@gmail.com'}</span>
+                    <span className="truncate">{profile.email || 'badugunagamallesh1@gmail.com'}</span>
                   </div>
                   <button
                     id="about-copy-email-btn"
